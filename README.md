@@ -19,15 +19,8 @@ script.js – fetch + message handling
 requirements.txt – dependencies (Flask)
 
 Installation:
-cd "C:\Users\bhuru\OneDrive\Desktop\VAC - ml\llm"
-
-# create venv if missing
 python -m venv .venv
-
-# activate
 & ".\.venv\Scripts\Activate.ps1"
-
-# install deps
 python -m pip install -r requirements.txt
 
 Run:
